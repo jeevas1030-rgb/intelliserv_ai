@@ -1,0 +1,25 @@
+{
+  "name": "IntelliServe AI",
+  "description": "AI-powered customer service automation for Zoho",
+  "version": "1.0.0",
+  "components": {
+    "cliqtrix": {
+      "js": ["app.js", "config.js"],
+      "css": ["styles.css"],
+      "html": "index.html"
+    }
+  },
+  "dependencies": {
+    "zoho": {
+      "crm": ">=2.0",
+      "desk": ">=2.0",
+      "analytics": ">=1.0"
+    }
+  },
+  "permissions": [
+    "crm.contacts.read",
+    "crm.tickets.read",
+    "desk.tickets.read",
+    "analytics.dashboards.read"
+  ]
+}

@@ -1,0 +1,14 @@
+const CONFIG = {
+    MOCK_TICKETS: [
+        { id: 101, customer: "TechSolutions Chennai", contact: "Karthik Raja", subject: "API Rate Limiting Issue", message: "Production API hitting 429 errors.", priority: "high", status: "open", category: "Technical", sentiment: "negative", timestamp: Date.now() - 3600000 },
+        { id: 102, customer: "Madurai Textiles", contact: "Meena Kumari", subject: "GST Invoice Missing", message: "Need Dec invoice for tax filing.", priority: "medium", status: "open", category: "Billing", sentiment: "neutral", timestamp: Date.now() - 86400000 },
+        { id: 103, customer: "Coimbatore Motors", contact: "Senthil Kumar", subject: "Dark Mode Request", message: "Love the UI, need dark mode.", priority: "low", status: "resolved", category: "Feature", sentiment: "positive", timestamp: Date.now() - 172800000 },
+        { id: 104, customer: "Trichy Traders", contact: "Lakshmi Narayanan", subject: "Login Failure 403", message: "Agents cannot login since update.", priority: "high", status: "open", category: "Technical", sentiment: "negative", timestamp: Date.now() - 1800000 },
+        { id: 105, customer: "Salem Steel", contact: "Arun Vijay", subject: "Enterprise Upgrade", message: "Quote for 50 users please.", priority: "medium", status: "open", category: "Sales", sentiment: "positive", timestamp: Date.now() - 43200000 },
+        { id: 106, customer: "Erode Logistics", contact: "Divya Krishnan", subject: "PDF Export Blank", message: "Reports are empty when downloading.", priority: "medium", status: "open", category: "Technical", sentiment: "neutral", timestamp: Date.now() - 90000000 },
+        { id: 107, customer: "Thanjavur Arts", contact: "Murugan Vel", subject: "Payment Failed", message: "Card charged but account inactive.", priority: "high", status: "open", category: "Billing", sentiment: "negative", timestamp: Date.now() - 1200000 },
+        { id: 108, customer: "Vellore Tech", contact: "Anitha Rajan", subject: "Remove User", message: "Delete ex-employee account.", priority: "low", status: "resolved", category: "Support", sentiment: "neutral", timestamp: Date.now() - 250000000 },
+        { id: 109, customer: "Kanchipuram Silks", contact: "Saravanan M", subject: "App Crash on Upload", message: "Android app crashes on image upload.", priority: "high", status: "open", category: "Technical", sentiment: "negative", timestamp: Date.now() - 5000000 },
+        { id: 110, customer: "Tirunelveli Power", contact: "Priya Darshini", subject: "API Docs", message: "Pagination docs are unclear.", priority: "low", status: "open", category: "Support", sentiment: "neutral", timestamp: Date.now() - 600000 }
+    ]
+};
